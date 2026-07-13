@@ -1,0 +1,19 @@
+{
+  "num": 8,
+  "title": "City Traffic Emergency Siren Detector",
+  "concept": "Safety audio classification",
+  "summary": "Detect emergency siren-like patterns vs normal traffic noise fingerprints.",
+  "kind": "audio_class",
+  "labels": [
+    "siren",
+    "traffic"
+  ],
+  "demo_map": {
+    "siren": "EMERGENCY SIREN",
+    "traffic": "NORMAL TRAFFIC"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
